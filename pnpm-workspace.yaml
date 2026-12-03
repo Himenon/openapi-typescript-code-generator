@@ -1,5 +1,9 @@
 minimumReleaseAgeExclude:
   - "@himenon/path-oriented-data-structure"
+  # Security fix for GHSA-7c32-79xj-j3jp and the tar extraction vulnerabilities.
+  - "tar@8.0.2"
+  # Security fix for GHSA-ghv9-86vm-4v8m.
+  - "cross-spawn@6.0.7"
 
 minimumReleaseAge: 10080
 
@@ -11,6 +15,8 @@ allowBuilds:
 
 overrides:
   dot-prop@<4.2.1: ^4.2.1
-  minimatch@>=7.0.0 <11.0.1: ^11.0.1
+  minimatch@>=7.0.0 <11.0.7: ^11.0.9
   glob@>=9.0.0 <14.0.2: ^14.0.2
   undici@>=7.0.0 <7.30.1: ^7.30.1
+  tar@>=7.0.0 <8.0.2: ^8.0.2
+  cross-spawn@<6.0.7: ^6.0.7
